@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[61500,["/propozice-thermoluft-next/_next/static/chunks/0170p7r7fl-xk.js","/propozice-thermoluft-next/_next/static/chunks/0s~4gxz1gdpb9.js"],"ClientPageRoot"]
+3:I[54842,["/propozice-thermoluft-next/_next/static/chunks/0170p7r7fl-xk.js","/propozice-thermoluft-next/_next/static/chunks/0s~4gxz1gdpb9.js","/propozice-thermoluft-next/_next/static/chunks/1653_y76t.xzg.js","/propozice-thermoluft-next/_next/static/chunks/055tbqf3-wzt8.js"],"default"]
+6:I[92832,["/propozice-thermoluft-next/_next/static/chunks/0170p7r7fl-xk.js","/propozice-thermoluft-next/_next/static/chunks/0s~4gxz1gdpb9.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-thermoluft-next/_next/static/chunks/1653_y76t.xzg.js","async":true}],["$","script","script-1",{"src":"/propozice-thermoluft-next/_next/static/chunks/055tbqf3-wzt8.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"p1qcfaE1pIdgWuamguQMf"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
